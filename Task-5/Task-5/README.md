@@ -1,6 +1,6 @@
 # EdVyro Task 5 – Healthcare Analytics Decision Brief
 
-## Antidiabetic Medicine Stockout Analysis
+## Antidiabetic Stockout Analysis
 
 **Organization:** Saanjh Community Health  
 **Analysis Period:** January–October 2026  
@@ -40,7 +40,9 @@ Proposed actions include:
 
 ## 5. Presentation Recording
 
-[Watch the project presentation](https://drive.google.com/file/d/1K7lCNOJ2MlxMnfm5G172OgQwH5Ro2Acp/view?usp=sharing)
+**Watch the 4-minute project presentation:**
+
+[Click here to watch the presentation](https://drive.google.com/file/d/1K7lCNOJ2MlxMnfm5G172OgQwH5Ro2Acp/view?usp=sharing)
 
 ## 6. Methodology and Limitations
 
@@ -51,5 +53,7 @@ Stockout days are summed across products and months. Visit records do not necess
 ## 7. Conclusion
 
 The analysis identifies CL-05, Vidyanagar, as the priority branch for a targeted medicine availability improvement pilot. The proposed intervention aims to improve stock monitoring and replenishment practices.
+
+---
 
 *Note: This project uses fictional practice data prepared for educational and analytical purposes.*
